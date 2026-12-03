@@ -1,13 +1,17 @@
 
-const menuBtn = document.getElementById("menuBtn");
-const nav = document.getElementById("nav");
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
 
-menuBtn.addEventListener("click", () => {
-  nav.classList.toggle("open");
+menuToggle.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "✕" : "☰";
 });
 
-document.querySelectorAll(".nav a").forEach((link) => {
+document.querySelectorAll(".navigation a").forEach((link) => {
   link.addEventListener("click", () => {
-    nav.classList.remove("open");
+    navigation.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
   });
 });
