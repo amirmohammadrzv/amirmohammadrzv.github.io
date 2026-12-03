@@ -1,13 +1,12 @@
 
-/* تنظیمات اصلی */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
 
 :root {
     --bg: #161819;
-    --text: #e5e2dc;
+    --text: #e8e5df;
     --muted: #c7c3bc;
     --gold: #b88b50;
     --line: #383a3a;
-    --pill: #191b1c;
 }
 
 * {
@@ -23,266 +22,271 @@ html {
 body {
     background: var(--bg);
     color: var(--text);
-    font-family: "Vazirmatn", Tahoma, sans-serif;
+    font-family: "Vazirmatn", sans-serif;
     font-size: 14px;
     line-height: 2;
 }
 
+/* MAIN */
 
-/* محدوده اصلی سایت */
-
-.container {
-    width: min(100% - 36px, 544px);
+.wrapper {
+    width: 600px;
+    max-width: calc(100% - 36px);
     margin: 0 auto;
-    padding: 58px 0 52px;
+    padding: 55px 0 45px;
 }
 
-
-/* بخش معرفی */
+/* HERO */
 
 .hero {
     direction: ltr;
     display: flex;
-    align-items: flex-start;
-    gap: 22px;
-    min-height: 265px;
-    padding-bottom: 24px;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding-bottom: 35px;
     border-bottom: 1px solid var(--line);
 }
 
-.hero-content {
+.hero-text {
     flex: 1;
-    min-width: 0;
-    padding-top: 8px;
-    text-align: right;
+    text-align: center;
 }
 
-.name {
-    font-family: "Anton", Impact, sans-serif;
-    font-size: clamp(27px, 5vw, 36px);
+.hero-text h1 {
+    font-family: "Anton", sans-serif;
+    font-size: clamp(29px, 5vw, 39px);
     font-weight: 400;
-    line-height: 1.25;
+    line-height: 1.3;
     color: #f0eee8;
     white-space: nowrap;
 }
 
-.subtitle {
-    margin-top: 10px;
+.hero-text p {
     color: var(--gold);
     font-size: 13px;
-    font-weight: 500;
+    margin-top: 10px;
 }
 
-.profile-image {
-    width: 174px;
-    height: 258px;
-    flex: 0 0 174px;
+/* PROFILE IMAGE */
+
+.hero-photo {
+    width: 135px;
+    height: 195px;
+    flex-shrink: 0;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
     object-fit: cover;
-    object-position: center;
-    border-radius: 4px;
+    border-radius: 6px;
     transform: rotate(-3deg);
-    box-shadow: 0 5px 18px #0005;
+    box-shadow: 0 8px 25px rgba(0,0,0,.35);
 }
 
-
-/* درباره من */
+/* ABOUT */
 
 .about {
-    padding: 66px 0 42px;
+    padding: 55px 10px 40px;
+    text-align: center;
     border-bottom: 1px solid var(--line);
-    text-align: right;
 }
 
 .about p {
     color: var(--muted);
     font-size: 14px;
-    font-weight: 400;
-    line-height: 2.15;
+    line-height: 2.3;
+    text-align: center;
 }
 
+/* ALL SECTIONS */
 
-/* بخش های سایت */
-
-.section {
-    padding: 27px 0 25px;
+.content-section {
+    padding: 30px 0;
     border-bottom: 1px solid var(--line);
+    text-align: center;
 }
 
-.section-title {
-    margin-bottom: 20px;
+.content-section h2 {
     color: var(--text);
-    font-size: 18px;
+    font-size: 19px;
     font-weight: 800;
-    line-height: 1.6;
+    margin-bottom: 22px;
+    text-align: center;
 }
 
-
-/* دسته بندی ها */
+/* INTEREST TAGS */
 
 .tags {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 9px;
+    justify-content: center;
+    align-items: center;
+    gap: 11px;
+    direction: rtl;
 }
 
-.tag {
+.tags span {
     display: inline-flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+
     min-height: 43px;
-    padding: 7px 14px;
-    border: 1px solid #3a3c3d;
-    border-radius: 999px;
-    background: var(--pill);
-    color: #d2cec7;
+    padding: 7px 17px;
+
+    border: 1px solid #393b3c;
+    border-radius: 50px;
+
+    background: #191b1c;
+    color: #d6d2cb;
+
     font-size: 12px;
     font-weight: 500;
-    line-height: 1.5;
+
     white-space: nowrap;
-    transition: all 0.2s ease;
+
+    transition: all .3s ease;
 }
 
-.tag:hover {
+.tags span:hover {
+    color: var(--gold);
     border-color: var(--gold);
-    color: #f0d2a7;
-    transform: translateY(-2px);
+    background: #211e19;
+    transform: translateY(-3px);
 }
 
-
-/* تحصیلات */
+/* EDUCATION */
 
 .education {
-    display: grid;
-    grid-template-columns: auto auto;
-    justify-content: start;
-    gap: 6px 34px;
-    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    direction: rtl;
+    margin-bottom: 20px;
 }
 
-.education div {
+.education-item {
     display: flex;
     flex-direction: column;
+    align-items: center;
 }
 
-.label {
+.education-item span {
     color: var(--gold);
-    font-size: 11px;
-    font-weight: 500;
+    font-size: 12px;
 }
 
-.education strong {
+.education-item strong {
     color: var(--text);
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
 }
 
 .description {
     color: var(--muted);
     font-size: 13px;
-    line-height: 2.1;
-}
-
-
-/* فوتر */
-
-footer {
-    padding-top: 25px;
-    color: #85837e;
-    font-size: 11px;
+    line-height: 2.2;
     text-align: center;
 }
 
+/* FOOTER */
 
-/* نمایش در موبایل */
+footer {
+    padding: 30px 0 10px;
+    color: #85837e;
+    font-size: 12px;
+    text-align: center;
+    letter-spacing: .3px;
+}
 
-@media (max-width: 520px) {
+/* MOBILE */
 
-    .container {
-        width: min(100% - 34px, 420px);
-        padding-top: 34px;
+@media (max-width: 600px) {
+
+    .wrapper {
+        max-width: calc(100% - 32px);
+        padding-top: 35px;
     }
 
     .hero {
         gap: 15px;
-        min-height: 0;
-        padding-bottom: 22px;
+        padding-bottom: 25px;
     }
 
-    .profile-image {
-        width: 35%;
-        height: auto;
-        aspect-ratio: 2 / 3;
-        flex-basis: 35%;
+    .hero-photo {
+        width: 105px;
+        height: 155px;
     }
 
-    .hero-content {
-        padding-top: 7px;
-    }
-
-    .name {
-        font-size: clamp(19px, 5.2vw, 27px);
+    .hero-text h1 {
+        font-size: clamp(18px, 5vw, 27px);
         white-space: normal;
     }
 
-    .subtitle {
-        margin-top: 7px;
+    .hero-text p {
         font-size: 11px;
+        line-height: 1.9;
     }
 
     .about {
-        padding: 38px 0 30px;
+        padding: 35px 3px;
     }
 
     .about p {
         font-size: 13px;
-        line-height: 2.2;
+        line-height: 2.3;
     }
 
-    .section {
-        padding: 23px 0 22px;
+    .content-section {
+        padding: 25px 0;
     }
 
-    .section-title {
-        margin-bottom: 15px;
-        font-size: 17px;
+    .content-section h2 {
+        font-size: 18px;
+        margin-bottom: 18px;
     }
 
     .tags {
-        gap: 8px;
+        gap: 9px;
     }
 
-    .tag {
+    .tags span {
         min-height: 39px;
         padding: 6px 12px;
         font-size: 11px;
     }
+
+    .education {
+        gap: 30px;
+    }
+
+    .description {
+        font-size: 12px;
+    }
 }
 
+/* SMALL MOBILE */
 
-/* گوشی های کوچک */
+@media (max-width: 360px) {
 
-@media (max-width: 350px) {
+    .wrapper {
+        max-width: calc(100% - 24px);
+    }
 
-    .container {
-        width: calc(100% - 26px);
+    .hero-photo {
+        width: 90px;
+        height: 135px;
     }
 
     .hero {
-        gap: 11px;
+        gap: 10px;
     }
 
-    .name {
-        font-size: 18px;
+    .hero-text h1 {
+        font-size: 17px;
     }
 
-    .subtitle {
-        font-size: 10px;
-    }
-
-}
-.tag.active {
-    border-color: var(--gold);
-    color: var(--gold);
-    background: #28221a;
 }
