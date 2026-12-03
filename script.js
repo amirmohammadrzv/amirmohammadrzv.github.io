@@ -1,27 +1,13 @@
-// Select all main sections
-const sections = document.querySelectorAll(".section");
 
-// Create scroll animation
-const observer = new IntersectionObserver((entries) => {
-	entries.forEach((entry) => {
-		if (entry.isIntersecting) {
-			entry.target.classList.add("show");
-		}
-	});
-}, {
-	threshold: 0.15
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("nav");
+
+menuBtn.addEventListener("click", () => {
+  nav.classList.toggle("open");
 });
 
-// Observe sections
-sections.forEach((section) => {
-	section.classList.add("reveal");
-	observer.observe(section);
+document.querySelectorAll(".nav a").forEach((link) => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+  });
 });
-
-// Update footer year automatically
-const footer = document.querySelector("footer p:last-child");
-
-if (footer) {
-	footer.textContent =
-		`© ${new Date().getFullYear()} My Personal Website`;
-}

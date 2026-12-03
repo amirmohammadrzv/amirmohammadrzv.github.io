@@ -2,144 +2,379 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="وب‌سایت شخصی امیرمحمد؛ علایق، زندگی، تکنولوژی و مسیر آینده">
+  <title>امیرمحمد | وب‌سایت شخصی</title>
 
-    <title>وب‌سایت شخصی من</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-            <a href="#" class="logo">MY<span>SPACE.</span></a>
+<header class="header">
+  <nav class="nav container">
+    <a class="logo" href="#home">A<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">خانه</a></li>
-                <li><a href="#about">درباره من</a></li>
-                <li><a href="#skills">مهارت‌ها</a></li>
-                <li><a href="#projects">پروژه‌ها</a></li>
-                <li><a href="#contact">ارتباط</a></li>
-            </ul>
-        </nav>
-    </header>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-    <!-- Home -->
-    <section class="hero" id="home">
+    <div class="nav-links" id="navLinks">
+      <a href="#home">خانه</a>
+      <a href="#about">درباره من</a>
+      <a href="#interests">علایق</a>
+      <a href="#education">تحصیلات</a>
+      <a href="#skills">یادگیری</a>
+      <a href="#projects">پروژه‌ها</a>
+      <a href="#contact" class="nav-contact">پایان صفحه</a>
+    </div>
+  </nav>
+</header>
 
-        <div class="hero-content">
-            <p class="welcome">به وب‌سایت شخصی من خوش آمدی</p>
+<main>
 
-            <h1>
-                سلام، من
-                <span>نام شما</span>
-                هستم.
-            </h1>
+  <!-- صفحه اصلی -->
+  <section class="hero container" id="home">
 
-            <h2>علاقه‌مند به دنیای تکنولوژی و طراحی وب</h2>
+    <div class="hero-content reveal">
+      <span class="eyebrow">
+        <span class="dot"></span>
+        خوش اومدی به دنیای من
+      </span>
 
-            <p class="description">
-                اینجا فضایی برای معرفی من، مهارت‌ها و
-                پروژه‌هایی است که با علاقه می‌سازم.
-            </p>
+      <h1>
+        سلام، من<br>
+        <span>امیرمحمد</span> هستم.
+      </h1>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary">
-                    مشاهده پروژه‌ها
-                </a>
+      <p class="hero-description">
+        دانش‌آموز رشته ریاضی، علاقه‌مند به تکنولوژی،
+        ورزش و کشف تجربه‌های جدید.
+        اینجا قراره کمی بیشتر با دنیای من آشنا بشی.
+      </p>
 
-                <a href="#about" class="btn secondary">
-                    بیشتر درباره من
-                </a>
-            </div>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-dark">درباره من</a>
+        <a href="#interests" class="btn btn-light">علایق من</a>
+      </div>
+    </div>
+
+    <div class="hero-card reveal">
+      <div class="hero-card-top">
+        <span>MY PERSONAL WORLD</span>
+        <span class="card-symbol">✳</span>
+      </div>
+
+      <div class="hero-monogram">A</div>
+
+      <div class="hero-card-bottom">
+        <strong>Amirmohammad</strong>
+        <span>Dream • Learn • Grow</span>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- درباره من -->
+  <section class="section container" id="about">
+
+    <div class="section-heading reveal">
+      <span class="section-number">01 / ABOUT ME</span>
+      <h2>درباره من</h2>
+      <p>کمی بیشتر با شخصیت و دنیای من آشنا شو.</p>
+    </div>
+
+    <div class="about-box reveal">
+      <div class="about-mark">A.</div>
+
+      <div>
+        <h3>همیشه کنجکاو، همیشه در حال یادگیری</h3>
+
+        <p>
+          من امیرمحمد هستم؛ دانش‌آموز رشته ریاضی.
+          به یادگیری موضوعات جدید، مخصوصاً تکنولوژی و دنیای کامپیوتر
+          علاقه زیادی دارم.
+          از تجربه کردن چیزهای تازه لذت می‌برم و دوست دارم
+          در آینده مسیرم رو در رشته کامپیوتر ادامه بدم.
+          در کنار درس و یادگیری، ورزش، موسیقی، فیلم و بازی‌های
+          کامپیوتری هم بخش مهمی از علایق من هستند.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- علایق -->
+  <section class="section container" id="interests">
+
+    <div class="section-heading reveal">
+      <span class="section-number">02 / INTERESTS</span>
+      <h2>علایق من</h2>
+      <p>چیزهایی که از انجام دادنشان انرژی می‌گیرم.</p>
+    </div>
+
+    <div class="cards-grid">
+
+      <article class="info-card reveal">
+        <span class="card-icon">💻</span>
+        <h3>تکنولوژی</h3>
+        <p>
+          کنجکاوی درباره دنیای کامپیوتر، فناوری‌های جدید
+          و یادگیری مهارت‌های دیجیتال.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">⚽</span>
+        <h3>فوتبال</h3>
+        <p>
+          فوتبال یکی از ورزش‌های مورد علاقه منه
+          و از دنبال کردن و تجربه کردنش لذت می‌برم.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🏊</span>
+        <h3>شنا</h3>
+        <p>
+          شنا یکی از فعالیت‌های ورزشی مورد علاقه منه
+          و دوست دارم همیشه در برنامه‌ام جایی داشته باشه.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🚴</span>
+        <h3>دوچرخه‌سواری</h3>
+        <p>
+          دوچرخه‌سواری و تجربه مسیرهای جدید
+          از تفریحاتی هستند که دوست دارم.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🏋️</span>
+        <h3>باشگاه</h3>
+        <p>
+          ورزش کردن و حضور در باشگاه
+          از بخش‌های مورد علاقه زندگی روزمره منه.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🎮</span>
+        <h3>بازی کامپیوتری</h3>
+        <p>
+          بازی‌های کامپیوتری برای من
+          یک سرگرمی جذاب و فرصتی برای تجربه دنیاهای مختلف هستند.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🎧</span>
+        <h3>موسیقی</h3>
+        <p>
+          گوش دادن به موسیقی یکی از راه‌های مورد علاقه من
+          برای گذراندن اوقات فراغته.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🎬</span>
+        <h3>فیلم و سریال</h3>
+        <p>
+          تماشای فیلم و سریال و آشنا شدن با داستان‌ها
+          و دنیای متفاوت شخصیت‌ها رو دوست دارم.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- تحصیلات -->
+  <section class="section container" id="education">
+
+    <div class="section-heading reveal">
+      <span class="section-number">03 / EDUCATION</span>
+      <h2>تحصیلات و مسیر من</h2>
+      <p>مسیر یادگیری و هدفی که برای آینده دارم.</p>
+    </div>
+
+    <div class="about-box reveal">
+      <div class="about-mark">01</div>
+
+      <div>
+        <h3>رشته ریاضی</h3>
+        <p>
+          در حال تحصیل در رشته ریاضی هستم.
+          به مباحث علمی، حل مسئله و یادگیری علاقه دارم
+          و دوست دارم دانشم رو در زمینه‌های مختلف گسترش بدم.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- مهارت ها و یادگیری -->
+  <section class="section container" id="skills">
+
+    <div class="section-heading reveal">
+      <span class="section-number">04 / LEARNING</span>
+      <h2>چیزهایی که دوست دارم یاد بگیرم</h2>
+      <p>نگاهی به مسیر یادگیری و علاقه‌مندی‌های من.</p>
+    </div>
+
+    <div class="cards-grid">
+
+      <article class="info-card reveal">
+        <span class="card-icon">⌨️</span>
+        <h3>برنامه‌نویسی</h3>
+        <p>
+          یادگیری زبان‌های برنامه‌نویسی و ساختن
+          پروژه‌های کاربردی.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🌐</span>
+        <h3>طراحی وب</h3>
+        <p>
+          آشنایی بیشتر با طراحی سایت و ساخت صفحات
+          زیبا و کاربردی.
+        </p>
+      </article>
+
+      <article class="info-card reveal">
+        <span class="card-icon">🚀</span>
+        <h3>فناوری‌های جدید</h3>
+        <p>
+          کشف ابزارها، نرم‌افزارها و اتفاقات جدید
+          دنیای تکنولوژی.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- هدف های آینده -->
+  <section class="section container">
+
+    <div class="section-heading reveal">
+      <span class="section-number">05 / FUTURE GOALS</span>
+      <h2>نگاهی به آینده</h2>
+      <p>چیزهایی که دوست دارم در مسیر آینده به آن‌ها برسم.</p>
+    </div>
+
+    <div class="about-box reveal">
+      <div class="about-mark">∞</div>
+
+      <div>
+        <h3>آینده‌ای در دنیای کامپیوتر</h3>
+        <p>
+          یکی از هدف‌های مهم من ادامه تحصیل در رشته کامپیوتر در دانشگاهه.
+          دوست دارم برنامه‌نویسی رو بهتر یاد بگیرم،
+          پروژه‌های جدید بسازم و با فناوری‌های روز دنیا آشنا بشم.
+          باور دارم یادگیری هیچ‌وقت تموم نمی‌شه.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- پروژه ها -->
+  <section class="section container" id="projects">
+
+    <div class="section-heading reveal">
+      <span class="section-number">06 / PROJECTS</span>
+      <h2>پروژه‌های من</h2>
+      <p>شروع مسیر من در دنیای ساختن و خلاقیت.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-one">
+          <span>01</span>
         </div>
 
-        <div class="hero-image">
-            <div class="glow-circle">
-                <span>WELCOME</span>
-            </div>
+        <div class="project-info">
+          <span class="project-type">PERSONAL WEBSITE</span>
+          <h3>وب‌سایت شخصی من</h3>
+          <p>
+            ساخت این وب‌سایت با HTML، CSS و JavaScript
+            برای معرفی علایق و مسیر یادگیری من.
+          </p>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-two">
+          <span>02</span>
         </div>
 
-    </section>
-
-    <!-- About -->
-    <section class="section" id="about">
-        <h2 class="section-title">درباره من</h2>
-
-        <div class="about-card">
-            <p>
-                سلام! من یک فرد علاقه‌مند به یادگیری،
-                تکنولوژی و دنیای طراحی وب هستم.
-                هدف من یادگیری مهارت‌های جدید و ساخت
-                پروژه‌های خلاقانه است.
-            </p>
+        <div class="project-info">
+          <span class="project-type">FUTURE PROJECT</span>
+          <h3>پروژه‌های آینده</h3>
+          <p>
+            ایده‌های جدیدی که امیدوارم در مسیر یادگیری
+            به پروژه‌های واقعی تبدیلشان کنم.
+          </p>
         </div>
-    </section>
+      </article>
 
-    <!-- Skills -->
-    <section class="section" id="skills">
-        <h2 class="section-title">مهارت‌های من</h2>
+    </div>
 
-        <div class="skills-grid">
-            <div class="skill-card">HTML</div>
-            <div class="skill-card">CSS</div>
-            <div class="skill-card">JavaScript</div>
-            <div class="skill-card">Web Design</div>
-        </div>
-    </section>
+  </section>
 
-    <!-- Projects -->
-    <section class="section" id="projects">
-        <h2 class="section-title">پروژه‌های من</h2>
 
-        <div class="projects-grid">
-            <div class="project-card">
-                <span>01</span>
-                <h3>وب‌سایت شخصی</h3>
-                <p>اولین پروژه طراحی وب من.</p>
-            </div>
+  <!-- پایان صفحه -->
+  <section class="contact-section" id="contact">
 
-            <div class="project-card">
-                <span>02</span>
-                <h3>پروژه دوم</h3>
-                <p>به‌زودی پروژه جدید من اینجا قرار می‌گیرد.</p>
-            </div>
+    <div class="container contact-inner reveal">
 
-            <div class="project-card">
-                <span>03</span>
-                <h3>پروژه سوم</h3>
-                <p>در حال یادگیری و ساخت پروژه‌های جدید.</p>
-            </div>
-        </div>
-    </section>
+      <span class="section-number">07 / THE END</span>
 
-    <!-- Contact -->
-    <section class="section" id="contact">
-        <h2 class="section-title">ارتباط با من</h2>
+      <h2>
+        این تازه شروع<br>
+        یک مسیر جدیده.
+      </h2>
 
-        <div class="contact-card">
-            <p>
-                برای آشنایی با پروژه‌ها و فعالیت‌های من
-                می‌توانی از لینک‌های ارتباطی من استفاده کنی.
-            </p>
+      <p>
+        ممنون که به دنیای من سر زدی.
+        امیدوارم همیشه در حال یادگیری و پیشرفت باشیم.
+      </p>
 
-            <a href="mailto:your-email@example.com"
-               class="btn primary">
-                ارسال ایمیل
-            </a>
-        </div>
-    </section>
+      <a href="#home" class="btn btn-white">
+        بازگشت به ابتدای صفحه ↑
+      </a>
 
-    <!-- Footer -->
-    <footer>
-        <p>ساخته شده با علاقه ❤️</p>
-        <p>© 2026 My Personal Website</p>
-    </footer>
+    </div>
 
-    <script src="script.js"></script>
+  </section>
+
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a class="logo" href="#home">A<span>.</span></a>
+    <p>ساخته‌شده با علاقه توسط امیرمحمد</p>
+    <span>© <span id="year"></span></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
+
