@@ -1,37 +1,43 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const slides = document.querySelectorAll(".gallery-image");
+    const dots = document.querySelectorAll(".gallery-dot");
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+    if (slides.length === 0) return;
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", isOpen);
+    let currentIndex = 0;
+
+    function showSlide(index) {
+        currentIndex = (index + slides.length) % slides.length;
+
+        slides.forEach((slide, i) => {
+            slide.classList.toggle("active", i === currentIndex);
+        });
+
+        dots.forEach((dot, i) => {
+            dot.classList.toggle("active", i === currentIndex);
+        });
+    }
+
+    setInterval(() => {
+        showSlide(currentIndex + 1);
+    }, 3000);
 });
 
-document.querySelectorAll(".nav-links a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
-});
-
+const music = document.getElementById("backgroundMusic");
 const musicButton = document.getElementById("musicButton");
-const myAudio = document.getElementById("myAudio");
 
-musicButton.addEventListener("click", () => {
-  if (!myAudio.src || myAudio.getAttribute("src") === "") {
-    alert("هنوز فایل موسیقی اضافه نشده است.");
-    return;
-  }
+music.volume = 0.15;
 
-  if (myAudio.paused) {
-    myAudio.play();
-    musicButton.textContent = "Ⅱ";
-  } else {
-    myAudio.pause();
-    musicButton.textContent = "▶";
-  }
-});
-
-myAudio.addEventListener("ended", () => {
-  musicButton.textContent = "▶";
+musicButton.addEventListener("click", async () => {
+    if (music.paused) {
+        try {
+            await music.play();
+            musicButton.textContent = "♫ توقف موسیقی";
+        } catch (error) {
+            musicButton.textContent = "پخش موسیقی";
+        }
+    } else {
+        music.pause();
+        musicButton.textContent = "♫ پخش موسیقی";
+    }
 });
