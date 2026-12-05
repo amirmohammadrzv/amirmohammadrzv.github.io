@@ -41,3 +41,56 @@ musicButton.addEventListener("click", async () => {
         musicButton.textContent = "♫ پخش موسیقی";
     }
 });
+
+/* ==============================
+   LUXURY SCROLL REVEAL
+============================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const sections = document.querySelectorAll(
+        ".hero, .about, .content-section, footer"
+    );
+
+    // اگر مرورگر از انیمیشن پشتیبانی نکند
+    if (!("IntersectionObserver" in window)) {
+        sections.forEach(section => {
+            section.classList.add("is-visible");
+        });
+        return;
+    }
+
+    // نمایش مستقیم در صورت فعال بودن کاهش حرکت
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        sections.forEach(section => {
+            section.classList.add("is-visible");
+        });
+        return;
+    }
+
+    const observer = new IntersectionObserver(
+        function (entries) {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("is-visible");
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12,
+            rootMargin: "0px 0px -35px 0px"
+        }
+    );
+
+    sections.forEach(section => {
+        observer.observe(section);
+    });
+
+});
